@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nicepage Clone</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: #5B9BB8;
+      overflow-x: hidden;
+      position: relative;
+    }
+
+    .shape {
+      position: absolute;
+      border-radius: 50%;
+      background: rgba(173, 216, 230, 0.5);
+    }
+    .shape-1 {
+      width: 500px;
+      height: 500px;
+      top: -200px;
+      right: -100px;
+    }
+    .shape-2 {
+      width: 400px;
+      height: 400px;
+      bottom: -100px;
+      left: -50px;
+    }
+
+    .container {
+      max-width: 1000px;
+      margin: 50px auto;
+      padding: 20px;
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 20px;
+    }
+
+    .card {
+      background: white;
+      border-radius: 12px;
+      padding: 25px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+      border: 1px solid #d0e0e8;
+    }
+
+    .card-number {
+      font-size: 36px;
+      font-weight: bold;
+      color: #4A8FA7;
+      margin-bottom: 15px;
+    }
+
+    .card-text {
+      font-size: 14px;
+      color: #777;
+      line-height: 1.6;
+    }
+
+ 
+    .cookie-banner {
+      position: fixed;
+      bottom: 20px;
+      left: 20px;
+      width: 280px;
+      background: #222;
+      color: white;
+      padding: 15px;
+      border-radius: 8px;
+      font-size: 12px;
+      line-height: 1.4;
+    }
+
+    .cookie-banner a {
+      color: #4A8FA7;
+      text-decoration: underline;
+    }
+
+    .cookie-btn {
+      background: #4A8FA7;
+      color: white;
+      border: none;
+      padding: 6px 12px;
+      border-radius: 4px;
+      cursor: default;
+      margin-top: 10px;
+      font-size: 12px;
+    }
+
+   
+
+    @media (max-width: 768px) {
+      .container {
+        grid-template-columns: 1fr;
+        padding: 15px;
+        margin: 30px auto;
+      }
+
+      .card {
+        padding: 20px;
+      }
+
+      .card-number {
+        font-size: 30px;
+      }
+
+      .card-text {
+        font-size: 13px;
+      }
+
+      .cookie-banner {
+        width: 90%;
+        left: 5%;
+        bottom: 10px;
+        font-size: 11px;
+      }
+
+      .cookie-btn {
+        font-size: 11px;
+        padding: 5px 10px;
+      }
+
+      .watermark {
+        font-size: 10px;
+        right: 5px;
+        bottom: 5px;
+      }
+    }
+
+
+    @media (max-width: 480px) {
+      .container {
+        margin: 20px auto;
+      }
+
+      .card {
+        padding: 15px;
+      }
+
+      .card-number {
+        font-size: 26px;
+      }
+
+      .card-text {
+        font-size: 12px;
+      }
+
+      .cookie-banner {
+        font-size: 10px;
+        padding: 10px;
+      }
+
+      .cookie-btn {
+        font-size: 10px;
+        padding: 4px 8px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+
+  <div class="shape shape-1"></div>
+  <div class="shape shape-2"></div>
+
+
+  <div class="container">
+    <div class="card">
+      <div class="card-number">01</div>
+      <div class="card-text">насчет фона если вопросы будут , дипсикик хаьтад, код фона #5B9BB8</div>
+    </div>
+    <div class="card">
+      <div class="card-number">02</div>
+      <div class="card-text">английский мотт сун хац бакъ дар аьлач , укхаз фу яз дерг д понятий йолаж вац</div>
+    </div>
+    <div class="card">
+      <div class="card-number">03</div>
+      <div class="card-text">найс ту сию брат</div>
+    </div>
+    <div class="card">
+      <div class="card-number">04</div>
+      <div class="card-text">привет аьлач фу дар хац</div>
+    </div>
+    <div class="card">
+      <div class="card-number">05</div>
+      <div class="card-text">шевролет сила остальное могила аьлач баллаж дукха хург дар хьог1</div>
+    </div>
+    <div class="card">
+      <div class="card-number">06</div>
+      <div class="card-text">хьей хьеййййй 06 г1алг1ай вежарий, это г1алг1ай движ ди хьон</div>
+    </div>
+  </div>
+
+  
+
+  
